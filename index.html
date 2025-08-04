@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gradient Background</title>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body,
+    html {
+      padding: 0;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .bg-custom-dark {
+      background: linear-gradient(135deg, #0f0f0f, #1a1a2e, #2c2c54);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="min-h-screen border-gray-700 shadow-lg bg-gradient-to-r from-gray-800 to-gray-900">
+
+    <header class="sticky top-0 z-50 bg-gray-900 shadow-lg">
+      <div class="max-w-7xl mx-auto flex items-center justify-between p-6">
+        <!-- Logo / Name -->
+        <h1 class="text-3xl font-bold text-white hover:text-cyan-400 transition duration-300 cursor-pointer">
+          Shreya Kumari
+        </h1>
+
+        <!-- Navigation Menu -->
+        <nav>
+          <ul class="flex flex-wrap items-center space-x-6 text-base">
+            <li><a href="#" class="text-white hover:text-cyan-400 transition duration-300">Home</a></li>
+            <li><a href="#" class="text-white hover:text-cyan-400 transition duration-300">Skills</a></li>
+            <li><a href="#" class="text-white hover:text-cyan-400 transition duration-300">Projects</a></li>
+            <li><a href="#" class="text-white hover:text-cyan-400 transition duration-300">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+
+    <section id="hero"
+      class="min-h-screen bg-gradient-to-b from-gray-900 via-gray-800 to-black text-center px-6 py-16 flex items-center justify-center">
+      <div class="flex flex-col items-center justify-center max-w-4xl rounded-2xl p-10 shadow-xl">
+        <!-- Hero Heading -->
+        <h1 class="text-5xl sm:text-6xl font-extrabold text-white mb-6 leading-tight tracking-tight">
+          Welcome to My <span class="text-gradient">Dark Space</span> 👨‍💻
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-xl text-gray-300 font-medium mb-6">
+          Full-Stack Developer · UI/UX Enthusiast · Problem Solver
+        </p>
+
+        <!-- Description -->
+        <p class="text-lg text-gray-400 max-w-xl mb-8">
+          I craft sleek, responsive websites using technologies like <span
+            class="text-white font-semibold">React</span>, <span class="text-white font-semibold">Tailwind CSS</span>,
+          and <span class="text-white font-semibold">Node.js</span>.
+        </p>
+
+        <!-- Call-to-Action Buttons -->
+        <div class="flex flex-wrap justify-center gap-4 mb-6">
+          <button
+            class="px-6 py-3 bg-cyan-600 hover:bg-cyan-700 text-white rounded-lg text-lg shadow-md transform hover:scale-105">
+            Explore My Work
+          </button>
+          <button
+            class="px-6 py-3 border-2 border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-black rounded-lg text-lg transform hover:scale-105">
+            Download CV
+          </button>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="flex gap-6 text-white text-2xl">
+          <a href="https://github.com/yourusername" target="_blank" class="hover:text-cyan-400 transition"><i
+              class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" class="hover:text-cyan-400 transition"><i
+              class="fab fa-linkedin"></i></a>
+          <a href="mailto:youremail@example.com" class="hover:text-cyan-400 transition"><i
+              class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="p-10 mt-10 overflow-hidden" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-white mb-6 text-center">Skills</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-10">
+
+        <!-- JavaScript -->
+        <div
+          class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition-shadow duration-300"
+          data-aos="fade-right" data-aos-duration="1500">
+          <div class="text-yellow-400 text-4xl mb-4"><i class="fab fa-js-square"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">JavaScript</h2>
+          <p class="text-gray-300">Dynamic scripting language used for building interactive web interfaces.</p>
+        </div>
+
+        <!-- React -->
+        <div
+          class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition-shadow duration-300"
+          data-aos="fade-up" data-aos-duration="1500">
+          <div class="text-cyan-400 text-4xl mb-4"><i class="fab fa-react"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">React</h2>
+          <p class="text-gray-300">A powerful JavaScript library for creating fast, reusable UI components.</p>
+        </div>
+
+        <!-- Tailwind CSS -->
+        <div
+          class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition-shadow duration-300"
+          data-aos="fade-left" data-aos-duration="1500">
+          <div class="text-sky-400 text-4xl mb-4"><i class="fas fa-wind"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">Tailwind CSS</h2>
+          <p class="text-gray-300">Utility-first CSS framework that enables highly customizable design.</p>
+        </div>
+
+        <!-- Node.js -->
+        <div
+          class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition-shadow duration-300"
+          data-aos="fade-right" data-aos-duration="1500">
+          <div class="text-green-400 text-4xl mb-4"><i class="fab fa-node-js"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">Node.js</h2>
+          <p class="text-gray-300">Server-side JavaScript runtime for scalable backend applications.</p>
+        </div>
+
+        <!-- Git & GitHub -->
+        <div
+          class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition-shadow duration-300"
+          data-aos="fade-up" data-aos-duration="1500">
+          <div class="text-white text-4xl mb-4"><i class="fab fa-git-alt"></i> <i class="fab fa-github"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">Git & GitHub</h2>
+          <p class="text-gray-300">Version control and collaboration tools every developer loves.</p>
+        </div>
+
+        <!-- UI/UX Design -->
+        <div
+          class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition-shadow duration-300"
+          data-aos="fade-left" data-aos-duration="1500">
+          <div class="text-pink-300 text-4xl mb-4"><i class="fas fa-pencil-ruler"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">UI/UX Design</h2>
+          <p class="text-gray-300">Creating intuitive user experiences with elegant design principles.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="p-10 mt-10 overflow-hidden" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-white mb-6 text-center">Projects</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4 md:px-10">
+
+        <!-- Portfolio Website -->
+        <div class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition duration-300"
+          data-aos="fade-right" data-aos-duration="1500">
+          <div class="text-cyan-400 text-4xl mb-4"><i class="fas fa-globe"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">Personal Portfolio</h2>
+          <p class="text-gray-300">A responsive, animated portfolio built with React, Tailwind CSS & AOS.js to showcase
+            my development journey.</p>
+        </div>
+
+        <!-- Task Manager App -->
+        <div class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition duration-300"
+          data-aos="fade-up" data-aos-duration="1500">
+          <div class="text-yellow-300 text-4xl mb-4"><i class="fas fa-tasks"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">Task Manager App</h2>
+          <p class="text-gray-300">A full-stack CRUD application built with MERN stack for managing daily tasks and
+            deadlines efficiently.</p>
+        </div>
+
+        <!-- E-Commerce Site -->
+        <div class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition duration-300"
+          data-aos="fade-left" data-aos-duration="1500">
+          <div class="text-pink-400 text-4xl mb-4"><i class="fas fa-shopping-cart"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">E-Commerce Platform</h2>
+          <p class="text-gray-300">An online shopping interface with cart management, filtering, and integrated payment
+            gateway.</p>
+        </div>
+
+        <!-- Weather App -->
+        <div class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition duration-300"
+          data-aos="fade-right" data-aos-duration="1500">
+          <div class="text-blue-400 text-4xl mb-4"><i class="fas fa-cloud-sun"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">Live Weather App</h2>
+          <p class="text-gray-300">Fetches real-time weather data using OpenWeatherMap API. Styled with responsive cards
+            and temperature indicators.</p>
+        </div>
+
+        <!-- Blog CMS -->
+        <div class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition duration-300"
+          data-aos="fade-up" data-aos-duration="1500">
+          <div class="text-green-400 text-4xl mb-4"><i class="fas fa-blog"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">Blog CMS</h2>
+          <p class="text-gray-300">Content management system for blogs, allowing user authentication, post creation, and
+            rich text editing.</p>
+        </div>
+
+        <!-- Chat App -->
+        <div class="p-10 rounded-2xl shadow-2xl backdrop-blur-sm bg-white/5 hover:shadow-xl transition duration-300"
+          data-aos="fade-left" data-aos-duration="1500">
+          <div class="text-purple-400 text-4xl mb-4"><i class="fas fa-comments"></i></div>
+          <h2 class="text-2xl font-semibold mb-2 text-white">Real-Time Chat App</h2>
+          <p class="text-gray-300">Built with Socket.io and Node.js enabling real-time communication, user presence, and
+            emoji support.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact"
+      class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-gray-900 via-gray-800 to-black px-6 py-20">
+      <h2 class="text-4xl font-bold text-white mb-6">Get in Touch</h2>
+      <p class="text-gray-300 mb-10 text-center max-w-xl">
+        Interested in working together, have questions, or just want to say hi? Drop me a message and I’ll get back to
+        you soon!
+      </p>
+
+      <form class="w-full max-w-2xl bg-white/5 backdrop-blur-md rounded-xl p-8 shadow-xl space-y-6">
+        <div>
+          <label class="block text-white font-semibold mb-2">Name</label>
+          <input type="text" placeholder="Your Name"
+            class="w-full p-4 bg-gray-900 text-white rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-cyan-400">
+        </div>
+        <div>
+          <label class="block text-white font-semibold mb-2">Email</label>
+          <input type="email" placeholder="you@example.com"
+            class="w-full p-4 bg-gray-900 text-white rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-cyan-400">
+        </div>
+        <div>
+          <label class="block text-white font-semibold mb-2">Message</label>
+          <textarea rows="5" placeholder="Tell me something awesome..."
+            class="w-full p-4 bg-gray-900 text-white rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-cyan-400"></textarea>
+        </div>
+        <button type="submit"
+          class="px-6 py-3 bg-cyan-600 text-white font-bold rounded-lg hover:bg-cyan-700 transform hover:scale-105 transition">
+          Send Message
+        </button>
+      </form>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-6 mt-20">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between">
+
+        <p class="text-sm text-gray-400 mb-4 md:mb-0">
+          &copy; 2025 Hari Reshmi. Built with 💙 using React, Tailwind CSS & Node.js.
+        </p>
+
+        <div class="flex space-x-4 text-xl">
+          <!-- GitHub -->
+          <a href="https://github.com/harimeshmi" target="_blank" aria-label="GitHub Profile"
+            class="hover:text-cyan-400 transition"><i class="fab fa-github"></i></a>
+
+          <!-- LinkedIn -->
+          <a href="https://linkedin.com/in/harimeshmi" target="_blank" aria-label="LinkedIn Profile"
+            class="hover:text-cyan-400 transition"><i class="fab fa-linkedin"></i></a>
+
+          <!-- Email -->
+          <a href="mailto:harireshmi.dev@gmail.com" aria-label="Email Hari" class="hover:text-cyan-400 transition"><i
+              class="fas fa-envelope"></i></a>
+        </div>
+
+      </div>
+    </footer>
+
+  </main>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+
+</html>
